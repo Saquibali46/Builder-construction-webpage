@@ -1,0 +1,164 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: sans-serif;
+   
+    
+}
+  
+.navbar{
+    height: 100px;
+    background-color:white;
+    color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-logo{
+    padding: 50px;
+    height: 50px;
+    width: 142px;
+}
+.logo{
+    background-image: url("logo.png");
+    height: 50px;
+    width: 100%;
+    background-size: cover;
+}
+.tags{
+    color: #000000;
+    display: flex;
+    gap: 50px;
+
+    
+}
+.searchicon{
+    padding-right: 100px;
+}
+.tags div a{
+    text-decoration-line: none;
+    color: #000000;
+    font-weight: 400;
+}
+/* hero section */
+.hero{
+    background-attachment: fixed;
+    background-image: url("hbanner.png");
+    height: 600px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.heading h1{
+
+    color: white;
+    display: flex;
+    font-size: 60px;
+    gap: 10px;
+    justify-content: center;
+    
+}
+.heading h1 span{
+    background-color: #fab700;
+border-radius: 5px;
+color: #000000;
+
+}
+.msg{
+    color: white;
+}
+.button button{
+    padding: 15px 25px;
+    background-color: #000000;
+    color: #fab700;
+}
+.section{
+    height: 150px
+}
+
+.service h1{
+    
+    display: flex;
+    justify-content: center;
+}
+.service p{
+    color: #777777;
+    display: flex;
+    justify-content: center;
+}
+.opt{
+   height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 100px;
+
+}
+
+.opt .build{
+    margin: 30px;
+    height: 300px;
+    width: 300px;
+    p{
+        text-align: center;
+    color: #777777;    
+    }
+    
+}
+
+.opt p{
+margin: 30px;
+}
+.opt .paint{
+    height: 300px;
+    width: 300px;
+    p{
+        text-align: center;
+    color: #777777;    
+    }
+    
+} 
+.opt .repair{
+    height: 300px;
+    width: 300px;
+    p{
+        text-align: center;
+    color: #777777;    
+    }
+    
+}
+.opt h3{
+    margin-left: 60px;
+}
+.opt img{
+    margin-left: 110px;
+
+}
+.projects{
+    height: 150px;
+}
+.projects h1{
+display: flex;
+justify-content: center;
+}
+.projects p{
+    color: #777777;
+display: flex;
+justify-content: center;
+
+}
+.photos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr
+    grid-template-rows: 300px 300px;
+    grid-template-areas: 
+    "1 2 3"
+    "4 5 6";
+    
+    justify-content: center;
+    align-items: center;    
+}
